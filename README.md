@@ -4,7 +4,7 @@ Production-ready, distributed, asynchronous intelligence pipeline for automated 
 
 - **Live Google Sheet Dashboard (6 Tabs)**: [https://docs.google.com/spreadsheets/d/1NBvDUVfU9koTYhPR03eda0DGdKY3Hix9xAFDsDEUAcY/edit?usp=sharing](https://docs.google.com/spreadsheets/d/1NBvDUVfU9koTYhPR03eda0DGdKY3Hix9xAFDsDEUAcY/edit?usp=sharing)
 - **GitHub Repository**: [https://github.com/Tharun4743/AI_Engineer_Demo_Task](https://github.com/Tharun4743/AI_Engineer_Demo_Task)
-- **One-Click Windows Launcher**: [`run.bat`](file:///c:/Users/tharu/Documents/AI%20ENGINEER%20DEMO/run.bat) (Interactive menu + CLI runner)
+- **One-Click Windows Launcher**: [`run.bat`](run.bat) (Interactive menu + CLI runner)
 
 ---
 
@@ -166,7 +166,7 @@ GOOGLE_SHEET_ID=                                  # Optional: leave empty to cre
 ## 4. Execution Guide (One-Click Launcher & CLI)
 
 ### 4.1 One-Click Windows Launcher (`run.bat`)
-A standalone Windows batch launcher is provided at the root of the repository. Double-click [`run.bat`](file:///c:/Users/tharu/Documents/AI%20ENGINEER%20DEMO/run.bat) to launch an interactive menu, or execute it via terminal:
+A standalone Windows batch launcher is provided at the root of the repository. Double-click [`run.bat`](run.bat) to launch an interactive menu, or execute it via terminal:
 
 ```cmd
 :: Run complete pipeline (Phase 1 + Phase 2 + Export + Verification)
